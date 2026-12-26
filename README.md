@@ -42,4 +42,4 @@ Boğaz kıyısında kurgusal bir rezidans kulesi için geliştirdiğim telefon u
 
 ## Not
 
-Bu bir gösterim projesidir. Bina ve fiyatlar kurgusaldır, ödeme alınmaz. Bu depoda yalnızca yayınlanan sürüm bulunur, kaynak kod gizlidir. Tüm hakları saklıdır.
+Bu bir gösterim projesidir. Bina ve fiyatlar kurgusaldır, ödeme alınmaz. Yayındaki sürüm örnek veriyle çalışır, rezervasyonlar yalnızca kendi cihazında saklanır. Bu depoda yalnızca yayınlanan sürüm bulunur, kaynak kod gizlidir. Tüm hakları saklıdır.
