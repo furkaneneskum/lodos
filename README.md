@@ -8,19 +8,19 @@ Boğaz kıyısında kurgusal bir rezidans kulesi için geliştirdiğim telefon u
 <img src="ekran/ucus.jpg" width="24%" alt="Açılış: Marmara'dan Boğaz'a iniş">
 <img src="ekran/kule.jpg" width="24%" alt="Kule, gündüz">
 <img src="ekran/drone.jpg" width="24%" alt="Drone modu, tepeden bakış">
-<img src="ekran/gece.jpg" width="24%" alt="Drone modu, gece">
+<img src="ekran/gece.jpg" width="24%" alt="Kule, gece">
 </p>
 <p>
 <img src="ekran/kat.jpg" width="24%" alt="Kat seçimi">
 <img src="ekran/daire.jpg" width="24%" alt="Kuleden çıkan kat ve güneş alan saatler">
+<img src="ekran/salon.jpg" width="24%" alt="Salon, 360 derece">
 <img src="ekran/teras.jpg" width="24%" alt="Terastan gün doğumu">
-<img src="ekran/belge.jpg" width="24%" alt="Rezervasyon belgesi">
 </p>
 
 ## Özellikler
 
 - **Açılış:** gerçek kıyı çizgisi üzerine kurulu İstanbul'a, Marmara'nın üstünden Boğaz'daki kuleye iniş
-- **Drone:** kulenin çevresinde dönme ve tepeden bakış
+- **Drone:** kulenin çevresinde kesintisiz dönme ve tepeden bakış
 - **Kat seçimi:** 36 kat; seçilen kat kuleden çekmece gibi çıkar ve içi görünür
 - **360 derece gezinme:** salon, mutfak, yatak odası ve teras; telefonu çevirerek de gezilir, manzara kata göre değişir
 - **Güneş:** İstanbul'un o anki saatine göre güneşin gerçek yönü, odaya düşen ışık ve her odanın güneş aldığı saatler
@@ -32,11 +32,13 @@ Boğaz kıyısında kurgusal bir rezidans kulesi için geliştirdiğim telefon u
 | Bölüm | Kullanılanlar |
 |---|---|
 | Uygulama | React Native, Expo |
-| 360 derece görüntüleyici | WebGL |
+| Drone ve 360 derece görüntüleyici | WebGL |
 | Sunucu | Python, FastAPI, SQLite, pytest |
 | 3D sahneler | Blender (Python ile modellendi) |
 
 Üzerinde en çok durduğum konulardan biri, aynı katın iki kişiye birden verilmemesiydi. Bu kural veritabanındaki benzersiz indeksle sağlanıyor. Testte 8 kişi aynı katı aynı anda istiyor, yalnızca biri alabiliyor.
+
+Drone modunda elde her 10 derecede bir çekilmiş kare ve o karenin derinlik bilgisi var. Aradaki açılar telefonun ekran kartında bu derinliğe göre çiziliyor, bu sayede dönüş akıcı kalıyor ve daha az görüntü indiriliyor.
 
 Bir diğeri güneşti. Güneşin yeri astronomi formülüyle hesaplanıyor, odadaki her noktadan güneşe bir ışın gönderilip pencereden geçip geçmediğine bakılıyor.
 
