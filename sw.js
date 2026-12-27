@@ -6,5 +6,5 @@ self.addEventListener('fetch', (e) => {
   const u = new URL(e.request.url);
   if (e.request.method !== 'GET' || u.origin !== location.origin) return;
   if (KALICI.test(u.pathname)) e.respondWith(caches.open(DEPO).then(async (d) => (await d.match(e.request)) || fetch(e.request).then((y) => { if (y.ok) d.put(e.request, y.clone()); return y; })));
-  else if (e.request.mode === 'navigate') e.respondWith(fetch(e.request).then((y) => { const k = y.clone(); caches.open(DEPO).then((d) => d.put('./', k)); return y; }).catch(() => caches.match('./')));
+  else if (e.request.mode === 'navigate' && !u.pathname.includes('/foto/')) e.respondWith(fetch(e.request).then((y) => { const k = y.clone(); caches.open(DEPO).then((d) => d.put('./', k)); return y; }).catch(() => caches.match('./')));
 });
